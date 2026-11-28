@@ -1,6 +1,6 @@
 # viewport-lib
 
-viewport-lib is an embeddable 3D and 2D renderer for Rust. It is the rendering half of scientific and data visualisation applications, CAD and engineering tools, simulators, editors and games. It renders with your application's wgpu device and leaves the event loop to you, so a viewport happily renders in an egui, iced, Slint, Bevy or winit app like any other widget.
+viewport-lib is a 3D and 2D renderer for Rust. It renders physically based 3D scenes, scientific data, and 2D vector graphics. It can serve as the rendering layer of an engine or UI toolkit, or draw into a canvas within an existing application. It renders with your wgpu device and owns no window or event loop.
 
 ![A Roman temple district at night (Roman Street art pack by Leartes Studios); tinted glass shapes under coloured spot lights; a height field coloured by a colourmap with contour lines; a spiral galaxy drawn as a point cloud; a gear train with a selection outline and a transform gizmo; a forest clearing built from glTF models at sunset; a vector landscape with a path and a gradient selected, half of it shown as outlines; a tablet notification shade over a blurred photo; a network dashboard with a world map, a donut chart and area charts; text shaped in Latin, Arabic, Devanagari, Japanese, Greek and Cyrillic with colour emoji](https://raw.githubusercontent.com/grimandgreedy/viewport-lib/master/assets/readme/teaser.png)
 
